@@ -29,9 +29,9 @@
   "about.me.intro": "I'm an IT technician with a practical background in system administration, networking, hardware troubleshooting and software development. I enjoy understanding how systems work, diagnosing problems, and finding reliable solutions. My technical knowledge comes from formal vocational education, hands-on projects and continuous self-study.",
   "about.journey.title": "Journey",
   "about.journey.intro": "My interest in IT started in elementary school, where I experimented with Scratch and taught myself HTML, JavaScript and CSS. I later completed vocational studies in IT system and application operations, developing practical knowledge in networking, system administration, hardware and programming.",
-  "about.journey.outro": "My background mixes formal training with self-directed projects: home servers, small-scale networks, device repair, and automation that keeps services reliable without constant babysitting.",
+  "about.journey.outro": "My experience combines formal education with independent projects involving home servers, network configuration, device repair and practical automation.",
   "about.work.title": "What I work on",
-  "about.work.intro": "My practical focus is backend and systems work: service orchestration, game-server hosting, and small services and bridges. I also do hardware-level tinkering.",
+  "about.work.intro": "My practical interests include system administration, networking, Linux-based services, virtualization, hardware troubleshooting and software development. I enjoy working with both physical hardware and software infrastructure.",
   "about.highlights.title": "Project highlights",
   "about.outside.title": "Outside of work",
   "about.outside.intro": "I prefer solo hobbies where I can practice, iterate and be better than yesterday. I’m into pixel- and digital art.",
@@ -45,12 +45,12 @@
   "contact.profiles.title": "Profiles"
 ,
   "project.grantargo.title": "Grantargó Kft. - Website development",
-  "project.grantargo.desc": "Designed and implemented the corporate website: layout, responsive styles, and deployment pipelines to keep the site fast and maintainable.",
+  "project.grantargo.desc": "Designed and developed a corporate website, implementing its structure, responsive styling and frontend functionality.",
 
   "project.worktime.title": "C# GUI - Worktime document generator (Windows)",
   "project.worktime.desc": "A small Windows tool that automates worktime document creation by querying calendar/holiday APIs and producing formatted outputs for reporting.",
 
-  "project.sys.title": "Systems & Automation",
+  "project.sys.title": "Home Server & Infrastructure",
   "project.sys.desc": "Infrastructure work: orchestration, monitoring and small automation pieces that reduce manual intervention and improve reliability.",
 
   "project.chatbots.title": "Community chatbots - Discord",
