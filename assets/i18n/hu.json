@@ -1,3 +1,4 @@
+
 {
   "nav.home": "Főoldal",
   "nav.about": "Rólam",
@@ -11,95 +12,85 @@
   "title.gallery": "Galéria",
   "title.contact": "Kapcsolat",
 
-  "hero.hi": "Szia - Martin vagyok.",
-  "hero.tagline": "Gyakorlatias megközelítés, technológiai érdeklődés jellemez: szeretek hasznos dolgokat építeni, automatizálni az ismétlődő feladatokat, és szoftverrel meg hardverrel egyaránt foglalkozni. Amikor épp nem javítok valamit, pixel arttal és hardveres projektekkel kísérletezem.",
-  "cta.projects": "Projektjeim",
+  "hero.hi": "Szia, Martin vagyok.",
+  "hero.tagline": "Informatikai technikus vagyok, különösen érdekel a rendszerüzemeltetés, a hálózatok és az informatikai infrastruktúra. Szeretek műszaki problémákat feltárni és megoldani, megérteni a rendszerek működését, valamint gyakorlati megoldásokat készíteni szoftveres és hardveres területen egyaránt.",
+  "cta.projects": "Projektjeim megtekintése",
 
   "highlights.title": "Kiemelt projektek",
 
   "gallery.preview": "Galéria - előnézet",
   "gallery.view": "Teljes galéria megtekintése",
   "gallery.pixelart": "Pixel art",
-  "gallery.note": "Kis kísérletek - amit szórakozásból készítek. Libresprite-t használok a rajzokhoz.",
+  "gallery.note": "Szabadidőmben készített kisebb alkotások és kísérletek. A rajzokhoz LibreSprite-ot használok.",
 
   "about.title": "Rólam",
-  "about.intro": "Olyan megoldásokat szeretek, amelyek nap mint nap megbízhatóan működnek: egyszerű, ismételhető folyamatok bonyodalmak nélkül.",
+  "about.intro": "Olyan megoldásokat kedvelek, amelyek a mindennapokban is megbízhatóan működnek: átlátható, megismételhető folyamatok és olyan kisebb eszközök, amelyek felesleges bonyodalmak nélkül oldanak meg problémákat.",
   "about.readmore": "Bővebben",
+
   "about.me.title": "Rólam",
-  "about.me.intro": "Rendszerek üzemeltetése a fő területem: szerverek, automatizálás és kis szkriptek, amelyek kiváltják a kézi munkát. A megbízhatóság és a karbantarthatóság fontos számomra.",
-  "about.journey.title": "Utam",
-  "about.journey.intro": "Informatikai utam általános iskolás koromban Scratch-projektekkel indult; nem sokra rá HTML-t, JavaScriptet és CSS-t tanultam kíváncsiságból. Később szakirányú képzést végeztem rendszergazdai és hálózati területen.",
-  "about.journey.outro": "A hátterem a formális képzést és az önálló projekteket ötvözi: otthoni szerverek, kisebb hálózatok, eszközök javítása és olyan automatizálás, ami folyamatos felügyelet nélkül is megbízható működést biztosít.",
+  "about.me.intro": "Informatikai technikusként gyakorlati tapasztalatokat szereztem a rendszerüzemeltetés, a hálózatok, a hardveres hibakeresés és a szoftverfejlesztés területén. Szeretem megérteni a rendszerek működését, feltárni a problémák okait és megbízható megoldásokat találni. Tudásomat szakirányú képzés, önálló projektek és folyamatos önképzés révén fejlesztem.",
+
+  "about.journey.title": "Szakmai utam",
+  "about.journey.intro": "Az informatika iránti érdeklődésem általános iskolás koromban kezdődött Scratch-projektekkel, később pedig autodidakta módon kezdtem HTML-t, JavaScriptet és CSS-t tanulni. Informatikai rendszer- és alkalmazás-üzemeltető technikusként szereztem képesítést, amelynek során gyakorlati ismereteket szereztem a hálózatok, a rendszerüzemeltetés, a hardverek és a programozás területén.",
+  "about.journey.outro": "Szakmai hátteremet a formális képzés és az önálló projektek egészítik ki, többek között otthoni szerverek üzemeltetése, hálózatok konfigurálása, elektronikai eszközök javítása és gyakorlati automatizálási feladatok.",
+
   "about.work.title": "Mivel foglalkozom",
-  "about.work.intro": "Főként backend és rendszerek: szolgáltatások, játékszerverek üzemeltetése és fejlesztése. Emellett hobbiprojektekkel foglalkozom.",
+  "about.work.intro": "Gyakorlati érdeklődésem elsősorban a rendszerüzemeltetésre, a hálózatokra, a Linux-alapú szolgáltatásokra, a virtualizációra, a hardveres hibakeresésre és a szoftverfejlesztésre terjed ki. Szeretek fizikai eszközökkel és szoftveres infrastruktúrával egyaránt dolgozni.",
+
   "about.highlights.title": "Kiemelt projektek",
-  "about.outside.title": "Munka mellett",
-  "about.outside.intro": "Egyéni hobbikat űzök, ahol fejlődhetek: pixel art és DJ-mixelés.",
 
-  "projects.title": "Projektek",
+  "about.outside.title": "Szabadidőmben",
+  "about.outside.intro": "Szabadidőmben főként olyan egyéni hobbikkal foglalkozom, amelyekben folyamatosan fejlődhetek. Ilyen például a pixel art és a digitális grafika.",
 
-  "contact.title": "Lépj kapcsolatba",
-  "contact.intro": "Köszi, hogy benéztél - ha szeretnél kapcsolatba lépni velem, írj nyugodtan.",
-  "contact.where.title": "Hol érsz el",
-  "contact.primary.label": "Elsődleges:",
-  "contact.primary.value": "Üzenet a közösségi oldalakon - Instagram / Facebook",
+  "projects.title": "Projektek és munkák",
+
+  "contact.title": "Kapcsolat",
+  "contact.intro": "Érdekel a munkám, vagy szakmai lehetőséggel keresnél meg? Keress bátran e-mailben! Nyitott vagyok szakmai projektekre, együttműködésekre és munkalehetőségekre.",
+  "contact.where.title": "Elérhetőségeim",
   "contact.email.label": "E-mail:",
-  "contact.phone.label": "Telefon:",
-  "contact.profiles.title": "Profilok"
-,
-  "project.grantargo.title": "Grantargó Kft. - Weboldal fejlesztés",
-  "project.grantargo.desc": "Megterveztem és elkészítettem a cég weboldalát: elrendezés, reszponzivitás.",
+  "contact.profiles.title": "Profilok",
 
-  "project.worktime.title": "C# GUI - Munkaidő dokumentum generátor (Windows)",
-  "project.worktime.desc": "Egy kis Windows-os eszköz, ami automatizálja a munkaidő-dokumentumok készítését naptár/ünnepnap API-k segítségével.",
+  "project.grantargo.title": "Grantargó Kft. - Weboldalfejlesztés",
+  "project.grantargo.desc": "A vállalat weboldalának megtervezése és elkészítése, beleértve az oldal felépítését, a reszponzív megjelenést és a frontend funkcionalitást.",
 
-  "project.sys.title": "Rendszerek és automatizálás",
-  "project.sys.desc": "Infrastruktúra: monitorozás és kis automatizációk, amelyek csökkentik a kézi munkát és növelik a megbízhatóságot.",
+  "project.worktime.title": "C# grafikus alkalmazás - Munkaidő-dokumentumok generálása",
+  "project.worktime.desc": "Windowsos alkalmazás, amely naptári és munkaszüneti napokat tartalmazó API-k lekérdezésével automatizálja a munkaidő-dokumentumok elkészítését és a formázott kimutatások előállítását.",
+
+  "project.sys.title": "Otthoni szerver és infrastruktúra",
+  "project.sys.desc": "Otthoni szerverkörnyezet üzemeltetése és karbantartása, különböző szolgáltatások és személyes projektek futtatásával. A cél az átlátható konfiguráció, a megbízható működés és a szükséges kézi beavatkozások csökkentése.",
 
   "project.chatbots.title": "Közösségi chatbotok - Discord",
-  "project.chatbots.desc": "Chatbotok fejlesztése és üzemeltetése kisebb Discord-közösségeknek: moderáció, hasznos parancsok és testreszabott interakciók.",
+  "project.chatbots.desc": "Chatbotok fejlesztése és üzemeltetése kisebb Discord-közösségek számára, moderációs funkciókkal, hasznos parancsokkal és egyedi interakciókkal.",
 
-  "project.network.title": "Hálózattervezés és kiépítés (több telephely)",
-  "project.network.desc": "Hálózattervezés több telephelyre Cisco eszközökkel és vegyes szerverparkkal; reprodukálva Packet Tracer-ben, majd valós környezetben, AWS EC2-vel keverve.",
+  "project.network.title": "Több telephelyes hálózat tervezése és konfigurálása",
+  "project.network.desc": "Egy három épületből álló, fiktív vállalat hálózatának megtervezése és konfigurálása Cisco hálózati eszközökkel és különböző operációs rendszereket futtató szerverekkel. A projektet Cisco Packet Tracerben és valós eszközökön is megvalósítottuk, helyi és AWS EC2-alapú komponensekkel.",
 
-  "project.iot.title": "IoT projektek - Arduino & Raspberry Pi",
-  "project.iot.desc": "IoT-eszközök tervezése hobbi/suli projektekhez Arduino és Raspberry Pi használatával: mérés, automatizálás és adatgyűjtés.",
+  "project.iot.title": "IoT-projektek - Arduino és Raspberry Pi",
+  "project.iot.desc": "IoT-eszközök tervezése és készítése tanulmányi és hobbi projektekhez Arduino mikrovezérlők és Raspberry Pi modulok felhasználásával. A projektek többek között méréssel, automatizálással és adatgyűjtéssel foglalkoztak.",
 
-  "project.gameserver.title": "Játékszerver üzemeltetés - Minecraft Java",
-  "project.gameserver.desc": "Játékszerverek telepítése és üzemeltetése: teljesítményhangolás, mentések és plugin-kezelés többjátékos közösségeknek.",
+  "project.gameserver.title": "Játékszerverek üzemeltetése - Minecraft Java",
+  "project.gameserver.desc": "Minecraft játékszerverek telepítése és üzemeltetése, beleértve a teljesítmény optimalizálását, a biztonsági mentések kezelését és a bővítmények karbantartását.",
 
-  "project.hardware.title": "Hardverdiagnosztika és karbantartás",
-  "project.hardware.desc": "Android eszközök, laptopok és PC-k diagnosztikája és javítása: hőpaszta csere, hűtőrendszer tisztítás és alkatrészcserék.",
+  "project.hardware.title": "Hardverdiagnosztika és eszközjavítás",
+  "project.hardware.desc": "Androidos eszközök, laptopok és asztali számítógépek hibakeresése és javítása. A feladatok közé tartozott a processzorok újrapasztázása, a hűtőrendszerek tisztítása és különböző hardverelemek cseréje.",
 
-  "project.support.title": "Közösségi technikai támogatás és tanács",
-  "project.support.desc": "Technikai támogatás és probléma megelőző tanácsadás kis közösségeknek: problémamegoldás és ismétlődő hibák megszüntetése.",
+  "project.support.title": "Közösségi informatikai támogatás",
+  "project.support.desc": "Technikai segítségnyújtás és megelőző jellegű tanácsadás kisebb közösségek számára. Felmerülő problémák megoldása, konfigurációs segítség és visszatérő hibák megelőzése.",
 
-  "project.teaching.title": "Oktatás - mikrovezérlők és programozás alapjai",
-  "project.teaching.desc": "Gyakorlati foglalkozások fiataloknak mikrovezérlőkről és programozás alapjairól.",
+  "project.teaching.title": "Mikrovezérlők és programozási alapok oktatása",
+  "project.teaching.desc": "Gyakorlati foglalkozások tartása fiatalabb tanulók számára, mikrovezérlők és a programozás alapjainak bemutatásával, egyszerű feladatokon és projekteken keresztül.",
 
   "status.live": "élő",
-  "status.tooling": "tooling",
+  "status.tooling": "eszköz",
   "status.ongoing": "folyamatban",
   "status.education": "tanulmányi",
   "status.experimental": "kísérleti",
   "status.operational": "üzemeltetés",
-  "status.consulting": "tanács",
+  "status.consulting": "tanácsadás",
 
-  "gallery.caption.amethyst": "amethyst",
-  "gallery.caption.book": "book",
-  "gallery.caption.bundle": "bundle",
-  "gallery.caption.eyebat": "eyebat",
-  "gallery.caption.quartz": "quartz",
-  "gallery.caption.red_mushroom": "red mushroom",
-  "gallery.caption.slime": "slime",
+  "about.home_server.title": "Otthoni szerver üzemeltetése",
+  "about.home_server.desc": "Több szolgáltatást futtató otthoni szerverkörnyezetet üzemeltetek, amely játékszervereknek, botoknak és személyes projekteknek ad otthont. Fontos számomra az átlátható konfiguráció és a megbízható működés, hogy a szolgáltatások minimális kézi beavatkozással is elérhetők maradjanak.",
 
-  "about.home_server.title": "Otthoni szerver üzemeltetés",
-  "about.home_server.desc": "Üzemeltetek egy otthoni szervert több szolgáltatással (játékszerverek, botok, személyes projektek). Figyelem a reprodukálhatóságot és a monitorozást, hogy minél kevesebb felügyeletre legyen szükség.",
-  "about.discord.title": "Discord bridge & automatizálás",
-  "about.discord.desc": "Kis eszközök, amelyek összekötnek szolgáltatásokat és automatizálnak rutinfeladatokat - értesítések és botok. Gyakorlati, jól naplózott megoldások.",
-
-  "about.personality.title": "Személyiség (INTJ‑T)",
-  "about.personality.desc": "Stratégiai és analitikus szemlélet jellemez, inkább visszafogott alkat vagyok. Barátságos vagyok, és igyekszem jól működni csapatban is, de alapvetően a konkrét, írásos kommunikációt és az egyértelmű célokat preferálom a homályos egyeztetésekkel szemben. Erősségeim közé tartozik a rendszerszintű gondolkodás, a hosszú távú tervezés, valamint a hatékony és megbízható megoldásokra való törekvés. Néha nyersnek tűnhetek vagy kihagyhatom a formalitásokat, de törekszem az egyértelmű és tiszteletteljes együttműködésre.",
-  "about.values.title": "Elveim",
-  "about.values.desc": "Támogatom a javításhoz való jogot (right-to-repair) és követek gyakorlati javítással foglalkozó alkotókat. Fontos számomra a szakértelem és az olyan eszközök támogatása, amik hosszú távon használhatók."
+  "about.discord.title": "Discord-integráció és automatizálás",
+  "about.discord.desc": "Kisebb eszközök és automatizmusok, amelyek különböző szolgáltatásokat kapcsolnak össze és rutinfeladatokat egyszerűsítenek. Ide tartoznak például az állapotjelzések, értesítések és egyszerű chatbotok."
 }
