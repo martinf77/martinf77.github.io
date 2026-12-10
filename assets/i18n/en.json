@@ -12,8 +12,8 @@
   "title.contact": "Contact",
 
   "hero.hi": "Hi - I’m Martin.",
-  "hero.tagline": "Tech-savvy and hands-on: I build practical tools, automate repetitive tasks, and keep projects moving across software and hardware. When I’m not fixing things, I tinker with pixel art and hardware projects.",
-  "cta.projects": "See what I build",
+  "hero.tagline": "I'm an IT technician with a strong interest in system administration, networking and infrastructure. I enjoy troubleshooting technical problems, understanding how systems work, and building practical solutions through software and hardware.",
+  "cta.projects": "Explore my projects",
 
   "highlights.title": "Highlights",
 
@@ -26,25 +26,22 @@
   "about.intro": "I prefer solutions that are reliable day-to-day: clear, repeatable processes and small tools that solve problems without adding overhead.",
   "about.readmore": "Read more",
   "about.me.title": "About me",
-  "about.me.intro": "I keep systems running - servers, automation and small scripts that reduce manual work. I aim for reliable, maintainable solutions, favour clear logging and predictable behavior, and try to avoid unnecessary complexity.",
+  "about.me.intro": "I'm an IT technician with a practical background in system administration, networking, hardware troubleshooting and software development. I enjoy understanding how systems work, diagnosing problems, and finding reliable solutions. My technical knowledge comes from formal vocational education, hands-on projects and continuous self-study.",
   "about.journey.title": "Journey",
-  "about.journey.intro": "I started my IT journey in elementary school, making game projects on Scratch and teaching myself HTML, JavaScript and CSS. I later completed vocational studies and focused on system administration, networking and applied tooling.",
+  "about.journey.intro": "My interest in IT started in elementary school, where I experimented with Scratch and taught myself HTML, JavaScript and CSS. I later completed vocational studies in IT system and application operations, developing practical knowledge in networking, system administration, hardware and programming.",
   "about.journey.outro": "My background mixes formal training with self-directed projects: home servers, small-scale networks, device repair, and automation that keeps services reliable without constant babysitting.",
   "about.work.title": "What I work on",
   "about.work.intro": "My practical focus is backend and systems work: service orchestration, game-server hosting, and small services and bridges. I also do hardware-level tinkering.",
   "about.highlights.title": "Project highlights",
   "about.outside.title": "Outside of work",
-  "about.outside.intro": "I prefer solo hobbies where I can practice, iterate and be better than yesterday. I’m into pixel art and DJ mixing.",
+  "about.outside.intro": "I prefer solo hobbies where I can practice, iterate and be better than yesterday. I’m into pixel- and digital art.",
 
   "projects.title": "Work & projects",
 
   "contact.title": "Say hello",
-  "contact.intro": "Thanks for stopping by. Whether it's a commission, a collaboration, a question about my work, or just a friendly hello - I love hearing from people.",
+  "contact.intro": "Interested in my work or have a professional opportunity in mind? Feel free to contact me by email. I'm open to discussing technical projects, collaborations and employment opportunities.",
   "contact.where.title": "Where to reach me",
-  "contact.primary.label": "Primary (quick):",
-  "contact.primary.value": "Social DM - Instagram / Facebook",
-  "contact.email.label": "Email (detailed):",
-  "contact.phone.label": "Phone (scheduling):",
+  "contact.email.label": "Email:",
   "contact.profiles.title": "Profiles"
 ,
   "project.grantargo.title": "Grantargó Kft. - Website development",
@@ -85,21 +82,8 @@
   "status.operational": "operational",
   "status.consulting": "consulting",
 
-  "gallery.caption.amethyst": "amethyst",
-  "gallery.caption.book": "book",
-  "gallery.caption.bundle": "bundle",
-  "gallery.caption.eyebat": "eyebat",
-  "gallery.caption.quartz": "quartz",
-  "gallery.caption.red_mushroom": "red mushroom",
-  "gallery.caption.slime": "slime",
-
   "about.home_server.title": "Home-server orchestration",
   "about.home_server.desc": "I run and maintain a multi-service home server that hosts game instances, bots and personal projects. I focus on reproducible deployment and monitoring so services stay online with minimal intervention.",
   "about.discord.title": "Discord bridge & automation",
   "about.discord.desc": "Small tooling that connects services and automates routine tasks - status bridges, alerts and lightweight bots. These are practical tools: small, well-logged, and designed to fail gracefully.",
-
-  "about.personality.title": "Personality (INTJ‑T)",
-  "about.personality.desc": "I’m strategic, analytical and private by default, though I’m friendly and I try my best in social interactions. I prefer written, specific communication and clear goals over vague discussion. Strengths include systems thinking, long-term planning, and a focus on efficient, reliable solutions. I can sometimes come across as blunt or skip formalities, but I aim to be considerate and clear in collaboration.",
-  "about.values.title": "Values",
-  "about.values.desc": "I support the right-to-repair movement and follow creators like Salem Techsperts - practical repair and preservation matter to me. I value competence, autonomy and tools that empower sustained use over disposable convenience."
 }
