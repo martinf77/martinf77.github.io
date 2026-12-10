@@ -80,7 +80,7 @@
   "status.education": "education",
   "status.experimental": "experimental",
   "status.operational": "operational",
-  "status.consulting": "personal",
+  "status.consulting": "consulting",
 
   "about.home_server.title": "Home-server orchestration",
   "about.home_server.desc": "I run and maintain a multi-service home server that hosts game instances, bots and personal projects. I focus on reproducible deployment and monitoring so services stay online with minimal intervention.",
